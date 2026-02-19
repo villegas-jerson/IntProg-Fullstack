@@ -1,0 +1,82 @@
+
+.NavBar{
+    background-color:  greenyellow;
+    padding: 15px;;
+}
+
+.NavbarCont{
+    display: flex;
+  flex-direction:row;
+  gap: 1100px;  
+}
+
+.face{
+    display: flex;
+    justify-content: left;
+    
+}
+.form1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*modal Style */
+.modal {
+  display: none;
+  position: fixed; 
+  z-index: 1000; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  background-color: rgba(0,0,0,0.5);
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content, .Login-modal-content {
+  background-color: #fefefe;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 400px; 
+  max-width: 90%;
+  margin: auto; 
+ box-sizing: border-box;
+}
+
+.reg-form input, .login-form input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+/*modal Style */
+
+
+.adminPage{
+  display: none;
+}
+
+.addDrop{
+  display: none;
+}
+
+
+
